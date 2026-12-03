@@ -162,3 +162,5 @@ jobs:
           python evaluate.py --program_path initial.sv --results_dir result
           python -c 'import json; m=json.load(open("result/metrics.json")); c=json.load(open("result/correct.json")); assert c["correct"] and m["combined_score"]==1.0'
           python -c 'from evaluator import evaluate; x=evaluate("initial.sv"); assert x["combined_score"]==1.0 and x["generic_cells"]==4069; print(x)'
+
+# Verify the published PR head on this fork-only branch.
